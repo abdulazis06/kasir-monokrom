@@ -1,0 +1,131 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           Int      @id @default(autoincrement())
+  name         String
+  username     String   @unique
+  passwordHash String
+  role         String   @default("CASHIER") // OWNER | CASHIER
+  isActive     Boolean  @default(true)
+  tokenVersion Int      @default(1)
+  createdAt    DateTime @default(now())
+
+  shifts Shift[]
+  orders Order[]
+}
+
+model Shift {
+  id           Int       @id @default(autoincrement())
+  userId       Int
+  openingCash  Int
+  closingCash  Int?
+  expectedCash Int?
+  status       String    @default("OPEN") // OPEN | CLOSED
+  openedAt     DateTime  @default(now())
+  closedAt     DateTime?
+
+  user   User    @relation(fields: [userId], references: [id])
+  orders Order[]
+
+  @@index([userId, status])
+  @@index([openedAt])
+}
+
+model Category {
+  id        Int        @id @default(autoincrement())
+  name      String
+  slug      String     @unique
+  type      String     // BEVERAGE | FOOD
+  sortOrder Int        @default(0)
+  items     MenuItem[]
+}
+
+model MenuItem {
+  id          Int           @id @default(autoincrement())
+  categoryId  Int
+  name        String
+  description String?
+  basePrice   Int
+  hasVariants Boolean       @default(false)
+  isAvailable Boolean       @default(true)
+  isArchived  Boolean       @default(false)
+  createdAt   DateTime      @default(now())
+
+  category   Category      @relation(fields: [categoryId], references: [id])
+  variants   MenuVariant[]
+  orderItems OrderItem[]
+
+  @@index([categoryId, isArchived])
+}
+
+model MenuVariant {
+  id              Int      @id @default(autoincrement())
+  menuItemId      Int
+  groupName       String   // Paket | Rasa | Tipe | Suhu | Add-on
+  optionName      String   // 2 pcs | Coklat | Kuah | Ice | Extra Telor
+  priceDelta      Int      @default(0)
+  isPriceOverride Boolean  @default(false)
+
+  menuItem MenuItem @relation(fields: [menuItemId], references: [id], onDelete: Cascade)
+}
+
+model Order {
+  id             Int         @id @default(autoincrement())
+  receiptCode    String      @unique // DD/MM/YY/00001
+  userId         Int
+  shiftId        Int?
+  standNumber    String
+  orderType      String      // DINE_IN | TAKEAWAY
+  status         String      @default("PAID") // PAID | VOID
+  paymentMethod  String      // CASH | QRIS
+  totalItems     Int
+  totalQty       Int
+  subtotal       Int
+  discountAmount Int         @default(0)
+  grandTotal     Int
+  cashReceived   Int         @default(0)
+  changeAmount   Int         @default(0)
+  reprintCount   Int         @default(0)
+  voidReason     String?
+  createdAt      DateTime    @default(now())
+
+  user  User        @relation(fields: [userId], references: [id])
+  shift Shift?      @relation(fields: [shiftId], references: [id])
+  items OrderItem[]
+
+  @@index([createdAt])
+  @@index([status, createdAt])
+  @@index([shiftId, status])
+  @@index([userId, createdAt])
+}
+
+model OrderItem {
+  id                   Int     @id @default(autoincrement())
+  orderId              Int
+  menuItemId           Int?
+  itemNameSnapshot     String
+  categoryTypeSnapshot String  // BEVERAGE | FOOD
+  selectedVariantsJson String?
+  notes                String?
+  unitPrice            Int
+  quantity             Int
+  lineTotal            Int
+
+  order    Order     @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  menuItem MenuItem? @relation(fields: [menuItemId], references: [id], onDelete: SetNull)
+
+  @@index([orderId])
+  @@index([menuItemId])
+}
+
+model ReceiptSequence {
+  datePrefix String @id
+  lastNumber Int    @default(0)
+}
