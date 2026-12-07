@@ -1,0 +1,233 @@
+{
+  "cafeName": "Monokrom Cafe",
+  "currency": "IDR",
+  "categories": [
+    {
+      "name": "Matcha Club",
+      "slug": "matcha-club",
+      "type": "BEVERAGE",
+      "sortOrder": 1,
+      "items": [
+        { "name": "Matcha OG", "price": 19000 },
+        { "name": "Matcha Coco", "price": 20000 },
+        { "name": "Coklat Matcha", "price": 22000 },
+        { "name": "Pistachio Matcha", "price": 22000 },
+        { "name": "Matchacloud", "price": 20000 }
+      ]
+    },
+    {
+      "name": "Choco Club",
+      "slug": "choco-club",
+      "type": "BEVERAGE",
+      "sortOrder": 2,
+      "items": [
+        { "name": "Choco OG", "price": 17000 },
+        { "name": "Choco Hazelnut", "price": 18000 },
+        { "name": "Choco Caramel", "price": 18000 },
+        { "name": "Choco Coffe", "price": 20000 },
+        { "name": "Dark Choco Monokrom", "price": 20000 }
+      ]
+    },
+    {
+      "name": "Tea Series",
+      "slug": "tea-series",
+      "type": "BEVERAGE",
+      "sortOrder": 3,
+      "items": [
+        { "name": "Jasmine Tea", "price": 10000 },
+        { "name": "Lychee Tea", "price": 12000 },
+        { "name": "Apple Tea", "price": 12000 },
+        { "name": "Lemon Tea", "price": 12000 }
+      ]
+    },
+    {
+      "name": "Mocktail Coffe Club",
+      "slug": "mocktail-coffe-club",
+      "type": "BEVERAGE",
+      "sortOrder": 4,
+      "items": [
+        { "name": "Emotional Orange", "price": 18000 },
+        { "name": "Pineapple Fruits Americano", "price": 18000 },
+        { "name": "Air Mineral", "price": 5000 }
+      ]
+    },
+    {
+      "name": "Americano Gang",
+      "slug": "americano-gang",
+      "type": "BEVERAGE",
+      "sortOrder": 5,
+      "items": [
+        { "name": "Americano OG", "price": 15000 },
+        { "name": "Americano Arabica", "price": 20000 },
+        { "name": "Coco Americano", "price": 19000 },
+        { "name": "Aren Coco Americano", "price": 19000 }
+      ]
+    },
+    {
+      "name": "Manual Brew",
+      "slug": "manual-brew",
+      "type": "BEVERAGE",
+      "sortOrder": 6,
+      "items": [
+        { "name": "V60", "price": 25000 },
+        { "name": "Japanase", "price": 25000 },
+        { "name": "Kopi Tubruk", "price": 10000 },
+        { "name": "Kopi Susu Tubruk", "price": 12000 },
+        { "name": "Vietnam Drip", "price": 15000 },
+        { "name": "Espresso Shot", "price": 9000 }
+      ]
+    },
+    {
+      "name": "Susu Gang",
+      "slug": "susu-gang",
+      "type": "BEVERAGE",
+      "sortOrder": 7,
+      "items": [
+        { "name": "Susu Vanilla", "price": 15000 },
+        { "name": "Susu Caramel", "price": 15000 },
+        { "name": "Susu Pandan", "price": 17000 },
+        { "name": "Susu Pistachio", "price": 17000 }
+      ]
+    },
+    {
+      "name": "Milkbase",
+      "slug": "milkbase",
+      "type": "BEVERAGE",
+      "sortOrder": 8,
+      "items": [
+        { "name": "Red Velvet Latte", "price": 19000 },
+        { "name": "Taro Latte", "price": 19000 }
+      ]
+    },
+    {
+      "name": "Kopsu Gang",
+      "slug": "kopsu-gang",
+      "type": "BEVERAGE",
+      "sortOrder": 9,
+      "items": [
+        { "name": "Pandan Latte", "price": 20000, "description": "espresso milk and pandan" },
+        { "name": "Kopsus Hazelnut", "price": 20000, "description": "espresso, nutty taste" },
+        { "name": "Caramel Machiato", "price": 22000, "description": "espresso and caramel sauce" },
+        { "name": "Kopsu Aren", "price": 19000, "description": "espresso, milk with aren" },
+        { "name": "Kopsu Monokrom", "price": 18000, "description": "condensed milk, espresso & creamer" },
+        { "name": "Butterscoth Latte", "price": 22000, "description": "espresso milk and butterscotch" },
+        { "name": "Pistaschio Latte", "price": 22000, "description": "espresso milk and pistachio" },
+        { "name": "Caffe Latte", "price": 19000, "description": "single espresso, simple syrup, caramel syrup" },
+        { "name": "Cappucino", "price": 19000, "description": "espresso with foam milk" },
+        { "name": "Kopsu Vanilla", "price": 20000, "description": "espresso with vanilla syrup" }
+      ]
+    },
+    {
+      "name": "Pancong",
+      "slug": "pancong",
+      "type": "FOOD",
+      "sortOrder": 10,
+      "items": [
+        { "name": "Pancong Cocho Crunchy", "price": 15000 },
+        { "name": "Pancong Keju", "price": 15000 },
+        { "name": "Pancong Matcha Crunchy", "price": 15000 }
+      ]
+    },
+    {
+      "name": "Snackcrom",
+      "slug": "snackcrom",
+      "type": "FOOD",
+      "sortOrder": 11,
+      "items": [
+        { "name": "Nugget", "price": 14000 },
+        { "name": "Mix Platter", "price": 16000 },
+        { "name": "Sempol", "price": 12000 },
+        { "name": "Kentang Goreng", "price": 12000 },
+        { "name": "Cireng", "price": 12000 }
+      ]
+    },
+    {
+      "name": "Tangsu Gang",
+      "slug": "tangsu-gang",
+      "type": "FOOD",
+      "sortOrder": 12,
+      "items": [
+        { "name": "Ketan Susu Keju", "price": 15000 },
+        { "name": "Ketan Susu Coklat", "price": 15000 },
+        { "name": "Ketan Susu Coklat Keju", "price": 17000 }
+      ]
+    },
+    {
+      "name": "Dimsum",
+      "slug": "dimsum",
+      "type": "FOOD",
+      "sortOrder": 13,
+      "items": [
+        { "name": "Dimsum Original isi 4", "price": 14000 },
+        { "name": "Dimsum Mentai isi 4", "price": 19000 },
+        { "name": "Dimsum Monokrom isi 5", "price": 18000 },
+        { "name": "Dimsum Goreng isi 4", "price": 18000 }
+      ]
+    },
+    {
+      "name": "Indomie Food",
+      "slug": "indomie-food",
+      "type": "FOOD",
+      "sortOrder": 14,
+      "items": [
+        { "name": "Mie Nyemek + Telor", "price": 17000 },
+        {
+          "name": "Indomie Kuah / Goreng",
+          "price": 10000,
+          "variants": [
+            { "group": "Tipe", "option": "Kuah", "priceDelta": 0, "isPriceOverride": false },
+            { "group": "Tipe", "option": "Goreng", "priceDelta": 0, "isPriceOverride": false },
+            { "group": "Add-on", "option": "Extra Telor", "priceDelta": 3000, "isPriceOverride": false }
+          ]
+        },
+        {
+          "name": "Indomie Kuah / Goreng + Telor",
+          "price": 14000,
+          "variants": [
+            { "group": "Tipe", "option": "Kuah", "priceDelta": 0, "isPriceOverride": false },
+            { "group": "Tipe", "option": "Goreng", "priceDelta": 0, "isPriceOverride": false }
+          ]
+        },
+        { "name": "Extra Telor", "price": 3000 }
+      ]
+    },
+    {
+      "name": "Kue Balok",
+      "slug": "kue-balok",
+      "type": "FOOD",
+      "sortOrder": 15,
+      "items": [
+        {
+          "name": "Kue Balok",
+          "price": 8000,
+          "description": "Pilihan paket 2/3/4 pcs dengan 6 varian rasa",
+          "variants": [
+            { "group": "Paket", "option": "2 pcs", "priceDelta": 8000, "isPriceOverride": true },
+            { "group": "Paket", "option": "3 pcs", "priceDelta": 12000, "isPriceOverride": true },
+            { "group": "Paket", "option": "4 pcs", "priceDelta": 15000, "isPriceOverride": true },
+            { "group": "Rasa", "option": "Coklat", "priceDelta": 0, "isPriceOverride": false },
+            { "group": "Rasa", "option": "Tiramisu", "priceDelta": 0, "isPriceOverride": false },
+            { "group": "Rasa", "option": "Durian", "priceDelta": 0, "isPriceOverride": false },
+            { "group": "Rasa", "option": "Red Velvet", "priceDelta": 0, "isPriceOverride": false },
+            { "group": "Rasa", "option": "Taro", "priceDelta": 0, "isPriceOverride": false },
+            { "group": "Rasa", "option": "Matcha", "priceDelta": 0, "isPriceOverride": false }
+          ]
+        },
+        { "name": "Kue Balok + Es Krim", "price": 15000 }
+      ]
+    },
+    {
+      "name": "Rice Bowl",
+      "slug": "rice-bowl",
+      "type": "FOOD",
+      "sortOrder": 16,
+      "items": [
+        { "name": "Katsu Matah Bowl", "price": 20000, "description": "nasi, chicken katsu, sambal matah" },
+        { "name": "Katsu Matah + Telor", "price": 23000, "description": "nasi, chicken katsu, sambal matah + telor" },
+        { "name": "Dadar Taichan Crispy", "price": 18000, "description": "nasi, telor dadar crispy, sambel taichan, kerupuk" },
+        { "name": "Katsu Mentai + Telor", "price": 25000, "description": "nasi, chicken katsu, mentai + telor" },
+        { "name": "Nasi Telor Orak Arik", "price": 17000, "description": "nasi telor orak arik + sambel taichan + kerupuk" }
+      ]
+    }
+  ]
+}
